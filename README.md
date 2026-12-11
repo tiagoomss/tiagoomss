@@ -1,133 +1,179 @@
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0D1117&height=180&section=header&text=TIAGO%20MOURA&fontSize=42&fontColor=39D353&animation=fadeIn&fontAlignY=45&desc=Cloud%20%7C%20Infrastructure%20%7C%20Software%20Development&descAlignY=65&descSize=15" width="100%" />
-</div>1
+<!-- ================================================== -->
+<!-- HEADER -->
+<!-- ================================================== -->
 
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0D1117&height=180&section=header&text=TIAGO%20MOURA&fontSize=42&fontColor=39D353&animation=fadeIn&fontAlignY=45&desc=Cloud%20%7C%20Infrastructure%20%7C%20Software%20Development&descAlignY=65&descSize=15" width="100%" />
+
+<!-- ================================================== -->
+<!-- SOCIAL LINKS -->
+<!-- ================================================== -->
+
+<p align="center">
   <a href="https://github.com/tiagomss">
-    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/tiagoomss/">
-    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:tiagoms1000@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-</div>
+</p>
+
+<!-- ================================================== -->
+<!-- ABOUT ME -->
+<!-- ================================================== -->
+
+## About Me
+
+I'm an aspiring technology professional interested in Cloud Computing, Infrastructure, DevOps, and Software Development.
+
+I have completed the AWS re/Start program at Escola da Nuvem, where I developed foundational knowledge of cloud computing and AWS services.
+
+Currently, I'm strengthening my skills in Linux, Python, web development, and cloud technologies through hands-on projects and continuous learning.
+
+My goal is to build practical solutions, improve my technical knowledge, and grow in the technology industry.
+
+<!-- ================================================== -->
+<!-- TECHNOLOGIES -->
+<!-- ================================================== -->
+
+## Technologies & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,linux,bash,python,html,css,js,git,github&theme=dark" />
+</p>
+
+<!-- Add new technologies here as you gain practical experience. -->
+
+<!-- ================================================== -->
+<!-- PROJECTS -->
+<!-- ================================================== -->
+
+## Projects
+
+### 1. Jarva's — AWS Serverless Architecture
+
+Collaborative final project developed during the AWS re/Start program at Escola da Nuvem.
+
+A cloud-based solution designed around a serverless AWS architecture for intelligent document processing.
+
+**My Contributions:**
+- Contributed to project documentation and FAQ organization.
+- Improved the structure and clarity of the FAQ content.
+- Collaborated with other students throughout the project.
+
+**Technologies & Services:**
+AWS, Serverless Architecture, Cloud Computing.
+
+[View Repository](https://github.com/lbarretto/jarvas-aws-architecture)
 
 ---
 
-## 👨‍💻 About Me
+### 2. Pokédex
 
-Hello! I'm Tiago Moura, a technology enthusiast interested in Cloud Computing, Infrastructure, and Software Development.
+A web development project inspired by the Pokémon universe.
 
-I completed the **AWS re/Start program at Escola da Nuvem**, where I studied cloud computing and AWS fundamentals.
-
-I'm currently focused on improving my technical skills through courses, practical exercises, and personal projects.
-
-I enjoy exploring new technologies, solving problems, and turning ideas into practical solutions.
-
-My goal is to grow as a technology professional and build a strong foundation in Cloud and DevOps.
+[View Repository](https://github.com/tiagomss/projeto-pokedex)
 
 ---
 
-## 🛠️ Technologies & Tools
+### 3. Tic-Tac-Toe
 
-Technologies I have studied or explored:
+A simple interactive Tic-Tac-Toe game built with web technologies.
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=aws,linux,bash,python,html,css,js,git,github&theme=dark" alt="Technologies and tools" />
-</div>
+[View Repository](https://github.com/tiagomss/jogo-da-velha)
 
 ---
 
-## 🚀 Projects
+### 4. JavaScript Calculator
 
-A collection of personal projects and practical exercises.
+A calculator project developed to practice JavaScript fundamentals and programming logic.
 
-| Project | Description | Repository |
-|---|---|---|
-| Pokedex | Front-end practice project. | [View project](https://github.com/tiagomss/projeto-pokedex) |
-| Tic-Tac-Toe | JavaScript game project. | [View project](https://github.com/tiagomss/jogo-da-velha) |
-| JavaScript Calculator | Calculator built with JavaScript. | [View project](https://github.com/tiagomss/calculadora-js) |
-| X-Men Info | Front-end practice project. | [View project](https://github.com/tiagomss/x-men_info) |
-
-<!-- Add new projects to this table when they are ready to be published. -->
+[View Repository](https://github.com/tiagomss/calculadora-js)
 
 ---
 
-## 📚 Learning Center
+### 5. X-Men Info
 
-A place to track my courses and learning progress.
+A web project inspired by the X-Men universe, focused on practicing front-end development.
 
-### ✅ Completed
+[View Repository](https://github.com/tiagomss/x-men_info)
 
-| Course | Institution | Status |
-|---|---|---|
-| AWS re/Start | Escola da Nuvem | Completed |
+<!-- Add new projects to this section when they are ready to be published. -->
+
+<!-- ================================================== -->
+<!-- LEARNING CENTER -->
+<!-- ================================================== -->
+
+## Learning Center
+
+### Completed
+
+- AWS re/Start — Escola da Nuvem
+
+### To Resume
+
+- Full Stack Web Development — Programa BR
+- Git and GitHub Essentials for Developers — Geek University
+
+### Planned
+
+- The Ultimate DevOps Bootcamp — CodeCloud Training
+- Linux Essential — LinuxTips
+- Docker Essential — LinuxTips
+- Kubernetes Essential — LinuxTips
+- Terraform Essential — LinuxTips
 
 <!-- Add completed courses above this comment. -->
+<!-- Move courses to To Resume or In Progress when you actually start them. -->
 
-### 🔄 To Resume
+<!-- ================================================== -->
+<!-- LABS AND EXPERIMENTS -->
+<!-- ================================================== -->
 
-| Course | Institution / Platform | Status |
-|---|---|---|
-| Full Stack Web Development | Programa BR | To Resume |
-| Git and GitHub Essentials for Developers | Geek University | To Resume |
+## Labs & Experiments
 
-<!-- Move courses to Completed when finished. -->
-
-### 📌 Planned
-
-| Course | Institution / Platform | Status |
-|---|---|---|
-| The Ultimate DevOps Bootcamp | CodeCloud Training | Planned |
-| Linux Essential | LinuxTips | Planned |
-| Docker Essential | LinuxTips | Planned |
-| Kubernetes Essential | LinuxTips | Planned |
-| Terraform Essential | LinuxTips | Planned |
-
-<!-- Move a course to To Resume or In Progress when you actually start it. -->
-
----
-
-## 🧪 Labs & Experiments
-
-Practical exercises, experiments, and technical studies.
+Practical exercises, experiments, and technical studies focused on cloud computing, infrastructure, automation, and software development.
 
 <!-- Add new labs here after completing and documenting them. -->
 
----
+<!-- ================================================== -->
+<!-- LEARNING ROADMAP -->
+<!-- ================================================== -->
 
-## 🗺️ Learning Roadmap
+## Learning Roadmap
 
-Topics I plan to study and improve over time.
+- Linux & Infrastructure
+- Programming & Automation
+- Cloud Computing
+- DevOps & CI/CD
+- Web Development
 
-| Area | Topics |
-|---|---|
-| Linux & Infrastructure | Linux, Bash, Networking |
-| Programming | Python, HTML, CSS, JavaScript |
-| Cloud Computing | AWS Fundamentals, Cloud Services |
-| DevOps | Docker, CI/CD, Terraform, Kubernetes, Monitoring |
-| Development | APIs, Backend, Full Stack |
+<!-- Update this roadmap as your learning priorities evolve. -->
 
----
+<!-- ================================================== -->
+<!-- GITHUB ACTIVITY -->
+<!-- ================================================== -->
 
-## 📊 GitHub Activity
+## GitHub Activity
 
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tiagomss&theme=github_dark" height="180" alt="GitHub statistics" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tiagomss&theme=github_dark" height="180" alt="Most used languages" />
-</div>
+<p align="center">
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tiagomss&theme=github_dark" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tiagomss&theme=github_dark" />
+</p>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=tiagomss&theme=github-dark-blue&hide_border=true&ring=39D353&fire=39D353&currStreakLabel=39D353" alt="GitHub contribution streak" />
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=tiagomss&theme=github-dark-blue&hide_border=true&ring=39D353&fire=39D353&currStreakLabel=39D353" />
+</p>
 
----
+<!-- ================================================== -->
+<!-- FOOTER -->
+<!-- ================================================== -->
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=100&section=footer" width="100%" />
 
-  *Always learning. Always building. Always improving.*
-</div>
+<p align="center">
+  <i>Always learning. Always building. Always improving.</i>
+</p>
