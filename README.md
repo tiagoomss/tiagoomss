@@ -1,228 +1,133 @@
-# Antonio Tiago Moura da Silva
 
-### Cloud & DevOps | Linux • AWS • Python • Infrastructure
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0D1117&height=180&section=header&text=TIAGO%20MOURA&fontSize=42&fontColor=39D353&animation=fadeIn&fontAlignY=45&desc=Cloud%20%7C%20Infrastructure%20%7C%20Software%20Development&descAlignY=65&descSize=15" width="100%" />
+</div>
 
-```bash
-tiago@github:~$ whoami
-
-> Técnico em formação focado em Cloud & DevOps
-> Construindo projetos, laboratórios e automações
-> Aprendendo fazendo — e documentando o processo.
-```
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Antonio%20Tiago-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/tiago-moura-444bb2188)
-[![Gmail](https://img.shields.io/badge/Email-???.com-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:???)
-[![GitHub](https://img.shields.io/badge/GitHub-tiagoomss-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/tiagoomss)
-
----
-
-## 🧭 Sobre mim
-
-Sou profissional em transição para a área de tecnologia, atualmente direcionando minha formação para **Cloud Computing, Infraestrutura e DevOps**.
-
-Minha trajetória profissional desenvolveu competências que considero essenciais para tecnologia: comunicação, responsabilidade, organização, resolução de problemas e atenção aos detalhes.
-
-Agora estou transformando essas competências em habilidades técnicas por meio de:
-
-* ☁️ Cloud Computing e AWS
-* 🐧 Linux e administração de sistemas
-* 🐍 Python e automação
-* 🌐 Redes e fundamentos de infraestrutura
-* 🔧 Laboratórios práticos e troubleshooting
-* 📦 Projetos para construir experiência prática
-
-> Meu objetivo não é apenas aprender ferramentas.
-> É entender **como sistemas funcionam, como problemas são resolvidos e como infraestrutura pode ser automatizada.**
+<div align="center">
+  <a href="https://github.com/tiagomss">
+    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/tiagoomss/">
+    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:tiagoms1000@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</div>
 
 ---
 
-## ☁️ Cloud & DevOps
+## 👨‍💻 About Me
 
-### Cloud
+Hello! I'm Tiago Moura, a technology enthusiast interested in Cloud Computing, Infrastructure, and Software Development.
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square\&logo=amazonwebservices\&logoColor=white)
-![EC2](https://img.shields.io/badge/EC2-FF9900?style=flat-square\&logo=amazonec2\&logoColor=white)
-![S3](https://img.shields.io/badge/S3-569A31?style=flat-square\&logo=amazons3\&logoColor=white)
-![VPC](https://img.shields.io/badge/VPC-232F3E?style=flat-square\&logo=amazonwebservices\&logoColor=white)
-![IAM](https://img.shields.io/badge/IAM-232F3E?style=flat-square\&logo=amazonwebservices\&logoColor=white)
+I completed the **AWS re/Start program at Escola da Nuvem**, where I studied cloud computing and AWS fundamentals.
 
-### Sistemas & Infraestrutura
+I'm currently focused on improving my technical skills through courses, practical exercises, and personal projects.
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square\&logo=linux\&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square\&logo=ubuntu\&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square\&logo=gnubash\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)
+I enjoy exploring new technologies, solving problems, and turning ideas into practical solutions.
 
-### Programação & Automação
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square\&logo=css3\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)
+My goal is to grow as a technology professional and build a strong foundation in Cloud and DevOps.
 
 ---
 
-## 🧪 Labs & Experimentos
+## 🛠️ Technologies & Tools
 
-Uma parte importante da minha formação acontece fora dos cursos.
+Technologies I have studied or explored:
 
-Aqui ficam laboratórios criados para transformar teoria em prática.
-
-| Lab                 | Objetivo                                                         | Tecnologias        |
-| ------------------- | ---------------------------------------------------------------- | ------------------ |
-| ☁️ AWS Fundamentals | Explorar serviços e conceitos fundamentais da AWS                | AWS                |
-| 🐧 Linux Lab        | Administração, processos, arquivos, permissões e troubleshooting | Linux / Bash       |
-| 🌐 Networking Lab   | Praticar conceitos de IP, DNS, portas e conectividade            | Linux / Networking |
-| 🔐 Security Lab     | Explorar conceitos de IAM, permissões e boas práticas            | AWS / Linux        |
-| 🤖 Automation Lab   | Automatizar tarefas repetitivas                                  | Python / Bash      |
-| 📊 Monitoring Lab   | Observar processos, recursos e comportamento de sistemas         | Linux / Monitoring |
-
-> **Labs não são tutoriais copiados.**
-> A ideia é construir, quebrar, investigar e documentar.
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=aws,linux,bash,python,html,css,js,git,github&theme=dark" alt="Technologies and tools" />
+</div>
 
 ---
 
-## 🚀 Projetos
+## 🚀 Projects
 
-### ☁️ Projetos em Cloud
+A collection of personal projects and practical exercises.
 
-Projetos focados em infraestrutura, serviços AWS, automação e boas práticas de arquitetura.
+| Project | Description | Repository |
+|---|---|---|
+| Pokedex | Front-end practice project. | [View project](https://github.com/tiagomss/projeto-pokedex) |
+| Tic-Tac-Toe | JavaScript game project. | [View project](https://github.com/tiagomss/jogo-da-velha) |
+| JavaScript Calculator | Calculator built with JavaScript. | [View project](https://github.com/tiagomss/calculadora-js) |
+| X-Men Info | Front-end practice project. | [View project](https://github.com/tiagomss/x-men_info) |
 
-**Em construção**
-
-→ Projetos serão adicionados conforme avanço na trilha de AWS.
-
----
-
-### 🐍 Automação
-
-Projetos utilizando Python para resolver problemas reais e automatizar tarefas.
-
-**Próximos projetos**
-
-* Automação de tarefas administrativas
-* Integrações com APIs
-* Manipulação e organização de dados
-* Notificações automatizadas
-* Scripts para infraestrutura
+<!-- Add new projects to this table when they are ready to be published. -->
 
 ---
 
-### 🔧 Projetos de Infraestrutura
+## 📚 Learning Center
 
-Projetos voltados para Linux, redes, monitoramento e troubleshooting.
+A place to track my courses and learning progress.
 
-**Em desenvolvimento**
+### ✅ Completed
 
----
+| Course | Institution | Status |
+|---|---|---|
+| AWS re/Start | Escola da Nuvem | Completed |
 
-## 📚 Atualmente estudando
+<!-- Add completed courses above this comment. -->
 
-```text
-AWS
-████████████████░░░░  Cloud Fundamentals
+### 🔄 To Resume
 
-Linux
-██████████████░░░░░░  Administration & Troubleshooting
+| Course | Institution / Platform | Status |
+|---|---|---|
+| Full Stack Web Development | Programa BR | To Resume |
+| Git and GitHub Essentials for Developers | Geek University | To Resume |
 
-Python
-███████████░░░░░░░░░  Automation
+<!-- Move courses to Completed when finished. -->
 
-Networking
-█████████░░░░░░░░░░░  Fundamentals
+### 📌 Planned
 
-DevOps
-███████░░░░░░░░░░░░░  Foundations
-```
+| Course | Institution / Platform | Status |
+|---|---|---|
+| The Ultimate DevOps Bootcamp | CodeCloud Training | Planned |
+| Linux Essential | LinuxTips | Planned |
+| Docker Essential | LinuxTips | Planned |
+| Kubernetes Essential | LinuxTips | Planned |
+| Terraform Essential | LinuxTips | Planned |
 
-> A barra representa apenas meu estágio atual de aprendizado,
-> não uma porcentagem objetiva de domínio.
-
----
-
-## 🗺️ Minha trilha
-
-```text
-Fundamentos
-    │
-    ├── Linux
-    ├── Redes
-    └── Git
-          │
-          ▼
-Cloud
-    │
-    └── AWS
-          │
-          ▼
-Automação
-    │
-    ├── Python
-    └── Bash
-          │
-          ▼
-DevOps
-    │
-    ├── CI/CD
-    ├── Containers
-    ├── Monitoring
-    └── Infrastructure as Code
-          │
-          ▼
-      Cloud Engineer
-```
+<!-- Move a course to To Resume or In Progress when you actually start it. -->
 
 ---
 
-## 🎯 Objetivo profissional
+## 🧪 Labs & Experiments
 
-Meu foco de carreira está na interseção entre:
+Practical exercises, experiments, and technical studies.
 
-**Cloud + Linux + Automação + Infraestrutura + DevOps**
-
-Quero construir experiência prática trabalhando com ambientes reais, investigando problemas, automatizando processos e aprendendo continuamente.
-
-Meu objetivo de longo prazo é evoluir de fundamentos de infraestrutura para uma atuação cada vez mais completa em **Cloud e DevOps**.
+<!-- Add new labs here after completing and documenting them. -->
 
 ---
 
-## 📈 GitHub
+## 🗺️ Learning Roadmap
 
-Aqui você encontrará principalmente:
+Topics I plan to study and improve over time.
 
-* Laboratórios de aprendizado
-* Projetos pessoais
-* Scripts de automação
-* Estudos de AWS
-* Documentação de experimentos
-* Projetos desenvolvidos durante minha evolução profissional
-
-```bash
-$ git status
-
-On branch main
-Your journey is still being built.
-
-✔ Learn
-✔ Build
-✔ Break
-✔ Fix
-✔ Document
-✔ Repeat
-```
+| Area | Topics |
+|---|---|
+| Linux & Infrastructure | Linux, Bash, Networking |
+| Programming | Python, HTML, CSS, JavaScript |
+| Cloud Computing | AWS Fundamentals, Cloud Services |
+| DevOps | Docker, CI/CD, Terraform, Kubernetes, Monitoring |
+| Development | APIs, Backend, Full Stack |
 
 ---
 
-## 🤝 Vamos nos conectar?
+## 📊 GitHub Activity
 
-Estou aberto a oportunidades, networking e conversas relacionadas a:
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tiagomss&theme=github_dark" height="180" alt="GitHub statistics" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tiagomss&theme=github_dark" height="180" alt="Most used languages" />
+</div>
 
-**Cloud Computing • DevOps • Infraestrutura • Linux • AWS • Automação**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/tiago-moura-444bb2188)
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=tiagomss&theme=github-dark-blue&hide_border=true&ring=39D353&fire=39D353&currStreakLabel=39D353" alt="GitHub contribution streak" />
+</div>
 
 ---
 
-<sub>Construído com curiosidade, café e muitos problemas para resolver.</sub>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=100&section=footer" width="100%" />
 
+  *Always learning. Always building. Always improving.*
+</div>
